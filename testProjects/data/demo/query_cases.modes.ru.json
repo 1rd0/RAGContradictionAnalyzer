@@ -1,0 +1,58 @@
+[
+  {
+    "id": "mode-full-vaccine",
+    "mode": "full",
+    "question": "Безопасна ли вакцина против вируса X для взрослых?",
+    "language": "ru",
+    "top_k": 6,
+    "expect": {
+      "min_sources": 2,
+      "conflict": true
+    }
+  },
+  {
+    "id": "mode-rag-baseline-vaccine",
+    "mode": "rag_baseline",
+    "question": "Безопасна ли вакцина против вируса X для взрослых?",
+    "language": "ru",
+    "top_k": 6,
+    "expect": {
+      "min_sources": 2,
+      "conflict": false,
+      "max_conflicts": 0
+    }
+  },
+  {
+    "id": "mode-year-only-vaccine",
+    "mode": "year_only",
+    "question": "Безопасна ли вакцина против вируса X для взрослых?",
+    "language": "ru",
+    "top_k": 6,
+    "expect": {
+      "min_sources": 2,
+      "conflict": true
+    }
+  },
+  {
+    "id": "mode-doc-type-only-cardio",
+    "mode": "doc_type_only",
+    "question": "Какое целевое давление для взрослых с диабетом?",
+    "language": "ru",
+    "top_k": 6,
+    "expect": {
+      "min_sources": 2,
+      "conflict": true
+    }
+  },
+  {
+    "id": "mode-no-authority-sleep",
+    "mode": "no_authority",
+    "question": "Сколько часов сна рекомендуется взрослым?",
+    "language": "ru",
+    "top_k": 6,
+    "expect": {
+      "min_sources": 1,
+      "conflict": false
+    }
+  }
+]

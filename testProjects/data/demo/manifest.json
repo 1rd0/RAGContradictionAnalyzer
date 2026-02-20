@@ -1,0 +1,78 @@
+{
+  "dataset": "demo_ru_v1",
+  "description": "Русский демо-набор для RAG и анализа противоречий",
+  "documents": [
+    {
+      "file": "data/demo/docs/med_vaccine_official_ru.txt",
+      "source_id": "ru-med-1",
+      "source_title": "Клинический обзор A",
+      "source_url": "https://demo.local/med/a",
+      "source_author": "Редакция A",
+      "source_date": "2025-01-10",
+      "doc_type": "review",
+      "authority": 0.74,
+      "authority_method": "manual",
+      "dataset": "demo_ru_v1"
+    },
+    {
+      "file": "data/demo/docs/med_vaccine_alt_ru.md",
+      "source_id": "ru-med-2",
+      "source_title": "Альтернативный обзор B",
+      "source_url": "https://demo.local/med/b",
+      "source_author": "Редакция B",
+      "source_date": "2025-01-12",
+      "doc_type": "review",
+      "authority": 0.68,
+      "authority_method": "manual",
+      "dataset": "demo_ru_v1"
+    },
+    {
+      "file": "data/demo/docs/cardio_target_a_ru.csv",
+      "source_id": "ru-cardio-1",
+      "source_title": "Кардио стандарт A",
+      "source_url": "https://demo.local/cardio/a",
+      "source_author": "Экспертная группа A",
+      "source_date": "2024-11-01",
+      "doc_type": "standard",
+      "authority": 0.88,
+      "authority_method": "manual",
+      "dataset": "demo_ru_v1"
+    },
+    {
+      "file": "data/demo/docs/cardio_target_b_ru.json",
+      "source_id": "ru-cardio-2",
+      "source_title": "Региональный протокол C",
+      "source_url": "https://demo.local/cardio/c",
+      "source_author": "Экспертная группа C",
+      "source_date": "2024-10-20",
+      "doc_type": "protocol",
+      "authority": 0.73,
+      "authority_method": "manual",
+      "dataset": "demo_ru_v1"
+    },
+    {
+      "file": "data/demo/docs/sleep_hygiene_ru.md",
+      "source_id": "ru-sleep-1",
+      "source_title": "Рекомендации по сну",
+      "source_url": "https://demo.local/sleep/a",
+      "source_author": "Наблюдательная группа",
+      "source_date": "2025-02-01",
+      "doc_type": "guideline",
+      "authority": 0.81,
+      "authority_method": "manual",
+      "dataset": "demo_ru_v1"
+    },
+    {
+      "file": "data/demo/docs/sleep_risks_ru.txt",
+      "source_id": "ru-sleep-2",
+      "source_title": "Обзор D по утомлению",
+      "source_url": "https://demo.local/sleep/d",
+      "source_author": "Наблюдательная группа",
+      "source_date": "2025-02-03",
+      "doc_type": "review",
+      "authority": 0.76,
+      "authority_method": "manual",
+      "dataset": "demo_ru_v1"
+    }
+  ]
+}

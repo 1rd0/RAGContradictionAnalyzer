@@ -1,0 +1,48 @@
+{
+  "dataset": "resolver_tuning_demo_v1",
+  "description": "Labeled source-pair decisions for tuning resolver weights",
+  "items": [
+    {
+      "id": "vaccine-1",
+      "question": "Безопасна ли вакцина для взрослых?",
+      "source_a": {"source_id": "ru-med-1", "source_date": "2025-01-10", "doc_type": "review", "authority": 0.74},
+      "source_b": {"source_id": "ru-med-2", "source_date": "2025-01-12", "doc_type": "review", "authority": 0.68},
+      "label": "A"
+    },
+    {
+      "id": "vaccine-2",
+      "question": "Снижает ли вакцина госпитализацию?",
+      "source_a": {"source_id": "ru-med-1", "source_date": "2025-01-10", "doc_type": "review", "authority": 0.74},
+      "source_b": {"source_id": "ru-med-2", "source_date": "2025-01-12", "doc_type": "review", "authority": 0.68},
+      "label": "A"
+    },
+    {
+      "id": "cardio-1",
+      "question": "Целевое давление при диабете?",
+      "source_a": {"source_id": "ru-cardio-1", "source_date": "2024-11-01", "doc_type": "standard", "authority": 0.88},
+      "source_b": {"source_id": "ru-cardio-2", "source_date": "2024-10-20", "doc_type": "protocol", "authority": 0.73},
+      "label": "A"
+    },
+    {
+      "id": "cardio-2",
+      "question": "Какой стандарт по давлению надежнее?",
+      "source_a": {"source_id": "ru-cardio-1", "source_date": "2024-11-01", "doc_type": "standard", "authority": 0.88},
+      "source_b": {"source_id": "ru-cardio-2", "source_date": "2024-10-20", "doc_type": "protocol", "authority": 0.73},
+      "label": "A"
+    },
+    {
+      "id": "sleep-1",
+      "question": "Какой источник сна предпочесть?",
+      "source_a": {"source_id": "ru-sleep-1", "source_date": "2025-02-01", "doc_type": "guideline", "authority": 0.81},
+      "source_b": {"source_id": "ru-sleep-2", "source_date": "2025-02-03", "doc_type": "review", "authority": 0.76},
+      "label": "A"
+    },
+    {
+      "id": "sleep-2",
+      "question": "Есть ли явный лидер по источникам сна?",
+      "source_a": {"source_id": "ru-sleep-1", "source_date": "2025-02-01", "doc_type": "guideline", "authority": 0.81},
+      "source_b": {"source_id": "ru-sleep-2", "source_date": "2025-02-03", "doc_type": "review", "authority": 0.76},
+      "label": "both"
+    }
+  ]
+}

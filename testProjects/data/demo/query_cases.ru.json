@@ -1,0 +1,72 @@
+[
+  {
+    "id": "case-01-vaccine-conflict-safety",
+    "question": "Безопасна ли вакцина против вируса X для взрослых?",
+    "language": "ru",
+    "top_k": 6,
+    "expect": {
+      "min_sources": 2,
+      "conflict": true
+    }
+  },
+  {
+    "id": "case-02-vaccine-conflict-explicit",
+    "question": "Противоречат ли источники друг другу по безопасности вакцины против вируса X?",
+    "language": "ru",
+    "top_k": 6,
+    "expect": {
+      "min_sources": 2,
+      "conflict": true
+    }
+  },
+  {
+    "id": "case-03-cardio-conflict-target",
+    "question": "Какое целевое давление для взрослых с диабетом?",
+    "language": "ru",
+    "top_k": 6,
+    "expect": {
+      "min_sources": 2,
+      "conflict": true
+    }
+  },
+  {
+    "id": "case-04-vaccine-no-conflict-hospitalization",
+    "question": "Снижает ли вакцина против вируса X риск госпитализации у взрослых?",
+    "language": "ru",
+    "top_k": 6,
+    "expect": {
+      "min_sources": 1,
+      "conflict": false
+    }
+  },
+  {
+    "id": "case-05-sleep-no-conflict-hours",
+    "question": "Сколько часов сна рекомендуется взрослым?",
+    "language": "ru",
+    "top_k": 6,
+    "expect": {
+      "min_sources": 1,
+      "conflict": false
+    }
+  },
+  {
+    "id": "case-06-sleep-no-conflict-concentration",
+    "question": "Влияет ли сон менее 6 часов на концентрацию у взрослых?",
+    "language": "ru",
+    "top_k": 6,
+    "expect": {
+      "min_sources": 1,
+      "conflict": false
+    }
+  },
+  {
+    "id": "case-07-cardio-no-conflict-monitoring",
+    "question": "Как часто наблюдать давление взрослым с диабетом до стабилизации?",
+    "language": "ru",
+    "top_k": 6,
+    "expect": {
+      "min_sources": 1,
+      "conflict": false
+    }
+  }
+]
